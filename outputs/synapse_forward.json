@@ -1,0 +1,636 @@
+{
+  "contract": "ecosystem-explorer.v1",
+  "identity": "100048777766367/ecosystem-explorer",
+  "epoch": 1,
+  "timestamp": "2026-12-27T22:16:19.488760+00:00",
+  "status": "observed",
+  "repositories_observed": 104,
+  "repositories": [
+    {
+      "name": "369code",
+      "url": "https://github.com/100048777766367/369code",
+      "branch": "main",
+      "updated_at": "2024-08-08T04:19:03Z"
+    },
+    {
+      "name": "App-note",
+      "url": "https://github.com/100048777766367/App-note",
+      "branch": "main",
+      "updated_at": "2024-12-06T09:19:27Z"
+    },
+    {
+      "name": "atlas",
+      "url": "https://github.com/100048777766367/atlas",
+      "branch": "main",
+      "updated_at": "2026-11-12T07:21:49Z"
+    },
+    {
+      "name": "atlas-01",
+      "url": "https://github.com/100048777766367/atlas-01",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:38:37Z"
+    },
+    {
+      "name": "automaton",
+      "url": "https://github.com/100048777766367/automaton",
+      "branch": "main",
+      "updated_at": "2026-10-09T17:42:36Z"
+    },
+    {
+      "name": "capsule",
+      "url": "https://github.com/100048777766367/capsule",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:53Z"
+    },
+    {
+      "name": "chi-chu",
+      "url": "https://github.com/100048777766367/chi-chu",
+      "branch": "main",
+      "updated_at": "2024-12-16T16:23:41Z"
+    },
+    {
+      "name": "choice",
+      "url": "https://github.com/100048777766367/choice",
+      "branch": "main",
+      "updated_at": "2026-10-24T07:00:44Z"
+    },
+    {
+      "name": "clean",
+      "url": "https://github.com/100048777766367/clean",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:30Z"
+    },
+    {
+      "name": "cochlea",
+      "url": "https://github.com/100048777766367/cochlea",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:43:24Z"
+    },
+    {
+      "name": "console",
+      "url": "https://github.com/100048777766367/console",
+      "branch": "main",
+      "updated_at": "2026-10-24T08:43:27Z"
+    },
+    {
+      "name": "contract",
+      "url": "https://github.com/100048777766367/contract",
+      "branch": "main",
+      "updated_at": "2026-11-12T07:40:34Z"
+    },
+    {
+      "name": "cortex",
+      "url": "https://github.com/100048777766367/cortex",
+      "branch": "main",
+      "updated_at": "2026-10-27T12:19:30Z"
+    },
+    {
+      "name": "cover",
+      "url": "https://github.com/100048777766367/cover",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:28:56Z"
+    },
+    {
+      "name": "DeepSpeed",
+      "url": "https://github.com/100048777766367/DeepSpeed",
+      "branch": "master",
+      "updated_at": "2025-02-03T17:40:07Z"
+    },
+    {
+      "name": "distill",
+      "url": "https://github.com/100048777766367/distill",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:31:41Z"
+    },
+    {
+      "name": "distill-01",
+      "url": "https://github.com/100048777766367/distill-01",
+      "branch": "main",
+      "updated_at": "2026-10-18T08:59:47Z"
+    },
+    {
+      "name": "EAOS",
+      "url": "https://github.com/100048777766367/EAOS",
+      "branch": "main",
+      "updated_at": "2026-12-09T16:02:35Z"
+    },
+    {
+      "name": "ecosystem-explorer",
+      "url": "https://github.com/100048777766367/ecosystem-explorer",
+      "branch": "main",
+      "updated_at": "2026-10-23T14:12:20Z"
+    },
+    {
+      "name": "forge",
+      "url": "https://github.com/100048777766367/forge",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:02:54Z"
+    },
+    {
+      "name": "genome",
+      "url": "https://github.com/100048777766367/genome",
+      "branch": "main",
+      "updated_at": "2026-11-12T07:05:43Z"
+    },
+    {
+      "name": "golem",
+      "url": "https://github.com/100048777766367/golem",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:18:14Z"
+    },
+    {
+      "name": "homeostasis",
+      "url": "https://github.com/100048777766367/homeostasis",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:32:56Z"
+    },
+    {
+      "name": "HV01-Hoc-Vien-Minh-Triet",
+      "url": "https://github.com/100048777766367/HV01-Hoc-Vien-Minh-Triet",
+      "branch": "main",
+      "updated_at": "2026-02-11T14:51:51Z"
+    },
+    {
+      "name": "In-JavaScript-we-trust",
+      "url": "https://github.com/100048777766367/In-JavaScript-we-trust",
+      "branch": "master",
+      "updated_at": "2024-11-28T03:50:24Z"
+    },
+    {
+      "name": "investigation",
+      "url": "https://github.com/100048777766367/investigation",
+      "branch": "main",
+      "updated_at": "2026-10-24T07:00:46Z"
+    },
+    {
+      "name": "JTBTTYUO",
+      "url": "https://github.com/100048777766367/JTBTTYUO",
+      "branch": "main",
+      "updated_at": "2026-02-11T15:59:18Z"
+    },
+    {
+      "name": "kakakak",
+      "url": "https://github.com/100048777766367/kakakak",
+      "branch": "main",
+      "updated_at": "2024-12-16T16:29:00Z"
+    },
+    {
+      "name": "Knowledge-oriented-Security-Framework",
+      "url": "https://github.com/100048777766367/Knowledge-oriented-Security-Framework",
+      "branch": "main",
+      "updated_at": "2026-05-02T15:32:07Z"
+    },
+    {
+      "name": "manifest",
+      "url": "https://github.com/100048777766367/manifest",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:30:16Z"
+    },
+    {
+      "name": "medicine",
+      "url": "https://github.com/100048777766367/medicine",
+      "branch": "main",
+      "updated_at": "2026-10-24T07:00:48Z"
+    },
+    {
+      "name": "metal",
+      "url": "https://github.com/100048777766367/metal",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:43:20Z"
+    },
+    {
+      "name": "monad",
+      "url": "https://github.com/100048777766367/monad",
+      "branch": "main",
+      "updated_at": "2026-11-12T15:45:14Z"
+    },
+    {
+      "name": "monad-01",
+      "url": "https://github.com/100048777766367/monad-01",
+      "branch": "main",
+      "updated_at": "2026-11-12T13:00:21Z"
+    },
+    {
+      "name": "monad-02",
+      "url": "https://github.com/100048777766367/monad-02",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:32:23Z"
+    },
+    {
+      "name": "monitor",
+      "url": "https://github.com/100048777766367/monitor",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:36Z"
+    },
+    {
+      "name": "motor",
+      "url": "https://github.com/100048777766367/motor",
+      "branch": "main",
+      "updated_at": "2026-10-14T04:27:37Z"
+    },
+    {
+      "name": "n8n",
+      "url": "https://github.com/100048777766367/n8n",
+      "branch": "master",
+      "updated_at": "2025-07-04T20:27:33Z"
+    },
+    {
+      "name": "neuron",
+      "url": "https://github.com/100048777766367/neuron",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:30:09Z"
+    },
+    {
+      "name": "nexus",
+      "url": "https://github.com/100048777766367/nexus",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:43:20Z"
+    },
+    {
+      "name": "nexus-01",
+      "url": "https://github.com/100048777766367/nexus-01",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:02:05Z"
+    },
+    {
+      "name": "nexus-02",
+      "url": "https://github.com/100048777766367/nexus-02",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:24:13Z"
+    },
+    {
+      "name": "nexus-03",
+      "url": "https://github.com/100048777766367/nexus-03",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:28:01Z"
+    },
+    {
+      "name": "nexus-04",
+      "url": "https://github.com/100048777766367/nexus-04",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:25:59Z"
+    },
+    {
+      "name": "nexus-05",
+      "url": "https://github.com/100048777766367/nexus-05",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:38:42Z"
+    },
+    {
+      "name": "nexus-06",
+      "url": "https://github.com/100048777766367/nexus-06",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:14:15Z"
+    },
+    {
+      "name": "nexus-07",
+      "url": "https://github.com/100048777766367/nexus-07",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:41:02Z"
+    },
+    {
+      "name": "nexus-08",
+      "url": "https://github.com/100048777766367/nexus-08",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:45:33Z"
+    },
+    {
+      "name": "nexus-09",
+      "url": "https://github.com/100048777766367/nexus-09",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:45:16Z"
+    },
+    {
+      "name": "nexus-10",
+      "url": "https://github.com/100048777766367/nexus-10",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:53:21Z"
+    },
+    {
+      "name": "nexus-11",
+      "url": "https://github.com/100048777766367/nexus-11",
+      "branch": "main",
+      "updated_at": "2026-11-12T07:31:11Z"
+    },
+    {
+      "name": "nexus-12",
+      "url": "https://github.com/100048777766367/nexus-12",
+      "branch": "main",
+      "updated_at": "2026-11-12T07:58:28Z"
+    },
+    {
+      "name": "nexus-13",
+      "url": "https://github.com/100048777766367/nexus-13",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:06:07Z"
+    },
+    {
+      "name": "nexus-14",
+      "url": "https://github.com/100048777766367/nexus-14",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:16:32Z"
+    },
+    {
+      "name": "nexus-forge",
+      "url": "https://github.com/100048777766367/nexus-forge",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:29:46Z"
+    },
+    {
+      "name": "nexus-lottery",
+      "url": "https://github.com/100048777766367/nexus-lottery",
+      "branch": "main",
+      "updated_at": "2026-11-08T03:10:38Z"
+    },
+    {
+      "name": "nexus-treasury",
+      "url": "https://github.com/100048777766367/nexus-treasury",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:24:02Z"
+    },
+    {
+      "name": "nexus-vault",
+      "url": "https://github.com/100048777766367/nexus-vault",
+      "branch": "main",
+      "updated_at": "2026-10-17T07:42:11Z"
+    },
+    {
+      "name": "note-vi1.1",
+      "url": "https://github.com/100048777766367/note-vi1.1",
+      "branch": "main",
+      "updated_at": "2025-01-02T10:07:41Z"
+    },
+    {
+      "name": "note_app",
+      "url": "https://github.com/100048777766367/note_app",
+      "branch": "main",
+      "updated_at": "2024-12-06T11:02:20Z"
+    },
+    {
+      "name": "note_vi6",
+      "url": "https://github.com/100048777766367/note_vi6",
+      "branch": "main",
+      "updated_at": "2024-12-30T17:00:55Z"
+    },
+    {
+      "name": "notevi7",
+      "url": "https://github.com/100048777766367/notevi7",
+      "branch": "main",
+      "updated_at": "2024-12-30T17:48:18Z"
+    },
+    {
+      "name": "notevi8",
+      "url": "https://github.com/100048777766367/notevi8",
+      "branch": "main",
+      "updated_at": "2024-12-30T18:16:06Z"
+    },
+    {
+      "name": "nvm",
+      "url": "https://github.com/100048777766367/nvm",
+      "branch": "main",
+      "updated_at": "2026-10-11T13:45:16Z"
+    },
+    {
+      "name": "olfactory",
+      "url": "https://github.com/100048777766367/olfactory",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:19:43Z"
+    },
+    {
+      "name": "on",
+      "url": "https://github.com/100048777766367/on",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:21Z"
+    },
+    {
+      "name": "open",
+      "url": "https://github.com/100048777766367/open",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:57:45Z"
+    },
+    {
+      "name": "open-code",
+      "url": "https://github.com/100048777766367/open-code",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:57:43Z"
+    },
+    {
+      "name": "open-dir",
+      "url": "https://github.com/100048777766367/open-dir",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:57:38Z"
+    },
+    {
+      "name": "open-file",
+      "url": "https://github.com/100048777766367/open-file",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:57:40Z"
+    },
+    {
+      "name": "open-tree",
+      "url": "https://github.com/100048777766367/open-tree",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:57:36Z"
+    },
+    {
+      "name": "oracle",
+      "url": "https://github.com/100048777766367/oracle",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:46:47Z"
+    },
+    {
+      "name": "pilot",
+      "url": "https://github.com/100048777766367/pilot",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:52Z"
+    },
+    {
+      "name": "quarantine",
+      "url": "https://github.com/100048777766367/quarantine",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:34Z"
+    },
+    {
+      "name": "Quiz-code",
+      "url": "https://github.com/100048777766367/Quiz-code",
+      "branch": "main",
+      "updated_at": "2025-02-05T06:37:01Z"
+    },
+    {
+      "name": "refinery",
+      "url": "https://github.com/100048777766367/refinery",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:25:33Z"
+    },
+    {
+      "name": "refinery-01",
+      "url": "https://github.com/100048777766367/refinery-01",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:02:26Z"
+    },
+    {
+      "name": "release",
+      "url": "https://github.com/100048777766367/release",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:01Z"
+    },
+    {
+      "name": "retina",
+      "url": "https://github.com/100048777766367/retina",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:29:04Z"
+    },
+    {
+      "name": "retina-evolved",
+      "url": "https://github.com/100048777766367/retina-evolved",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:26Z"
+    },
+    {
+      "name": "review",
+      "url": "https://github.com/100048777766367/review",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:30:18Z"
+    },
+    {
+      "name": "rollback",
+      "url": "https://github.com/100048777766367/rollback",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:41Z"
+    },
+    {
+      "name": "seal",
+      "url": "https://github.com/100048777766367/seal",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:39Z"
+    },
+    {
+      "name": "seed",
+      "url": "https://github.com/100048777766367/seed",
+      "branch": "main",
+      "updated_at": "2026-11-12T17:32:48Z"
+    },
+    {
+      "name": "seed-01",
+      "url": "https://github.com/100048777766367/seed-01",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:11:19Z"
+    },
+    {
+      "name": "seed-02",
+      "url": "https://github.com/100048777766367/seed-02",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:42:28Z"
+    },
+    {
+      "name": "seed-bodhi",
+      "url": "https://github.com/100048777766367/seed-bodhi",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:34:41Z"
+    },
+    {
+      "name": "seed-bodhi-02",
+      "url": "https://github.com/100048777766367/seed-bodhi-02",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:05:42Z"
+    },
+    {
+      "name": "shunya",
+      "url": "https://github.com/100048777766367/shunya",
+      "branch": "main",
+      "updated_at": "2026-11-12T15:24:34Z"
+    },
+    {
+      "name": "sieu-xor-node",
+      "url": "https://github.com/100048777766367/sieu-xor-node",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:29:31Z"
+    },
+    {
+      "name": "signal",
+      "url": "https://github.com/100048777766367/signal",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:43Z"
+    },
+    {
+      "name": "storage",
+      "url": "https://github.com/100048777766367/storage",
+      "branch": "main",
+      "updated_at": "2026-10-24T08:58:44Z"
+    },
+    {
+      "name": "switch",
+      "url": "https://github.com/100048777766367/switch",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:55Z"
+    },
+    {
+      "name": "tactile",
+      "url": "https://github.com/100048777766367/tactile",
+      "branch": "main",
+      "updated_at": "2026-11-12T16:05:46Z"
+    },
+    {
+      "name": "tag",
+      "url": "https://github.com/100048777766367/tag",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:34:50Z"
+    },
+    {
+      "name": "testing",
+      "url": "https://github.com/100048777766367/testing",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:28:59Z"
+    },
+    {
+      "name": "thalamus",
+      "url": "https://github.com/100048777766367/thalamus",
+      "branch": "main",
+      "updated_at": "2026-11-12T13:29:08Z"
+    },
+    {
+      "name": "vault",
+      "url": "https://github.com/100048777766367/vault",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:16:11Z"
+    },
+    {
+      "name": "vault-01",
+      "url": "https://github.com/100048777766367/vault-01",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:10:25Z"
+    },
+    {
+      "name": "vault-02",
+      "url": "https://github.com/100048777766367/vault-02",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:10:13Z"
+    },
+    {
+      "name": "vault-03",
+      "url": "https://github.com/100048777766367/vault-03",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:10:31Z"
+    },
+    {
+      "name": "vault-04",
+      "url": "https://github.com/100048777766367/vault-04",
+      "branch": "main",
+      "updated_at": "2026-11-12T08:26:24Z"
+    },
+    {
+      "name": "verify",
+      "url": "https://github.com/100048777766367/verify",
+      "branch": "main",
+      "updated_at": "2026-10-24T06:29:48Z"
+    },
+    {
+      "name": "Wpesetd-AI",
+      "url": "https://github.com/100048777766367/Wpesetd-AI",
+      "branch": "main",
+      "updated_at": "2026-03-14T17:04:49Z"
+    }
+  ],
+  "previous_quantum_cid": null,
+  "quantum_cid": "8b0ef7c8f7c6cd79d84e5f085d41f2e4d208f7be3f184744fd5e76e89e8737a9"
+}
