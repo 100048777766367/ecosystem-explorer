@@ -1,0 +1,53 @@
+name: Ecosystem Explorer
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [ main ]
+  schedule:
+    - cron: '45 */4 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ecosystem-explorer-sync
+  cancel-in-progress: false
+
+jobs:
+  run-node:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+        with:
+          fetch-depth: 1
+
+      - name: Set up Python 3.14
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.14'
+
+      - name: Run kernel
+        env:
+          REPO_OWNER: ${{ github.repository_owner }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python -B kernel.py
+
+      - name: Save state
+        run: |
+          git config user.name "ecosystem-explorer"
+          git config user.email "ecosystem-explorer@users.noreply.github.com"
+          git remote set-url origin https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}.git
+          TARGET_BRANCH=$(git rev-parse --abbrev-ref HEAD)
+          [ "$TARGET_BRANCH" = "HEAD" ] || [ -z "$TARGET_BRANCH" ] && TARGET_BRANCH="main"
+          git fetch origin "$TARGET_BRANCH"
+          git reset origin/"$TARGET_BRANCH"
+          git add synapses/state.json outputs/synapse_forward.json memory/events.jsonl 2>/dev/null || true
+          if ! git diff --staged --quiet; then
+            git commit -m "Record node state [skip ci]"
+            git push origin "HEAD:$TARGET_BRANCH"
+          else
+            echo "No state changes to commit."
+          fi
