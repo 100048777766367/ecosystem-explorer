@@ -1,8 +1,8 @@
 {
   "identity": "100048777766367/ecosystem-explorer",
-  "epoch": 1,
-  "last_run": "2026-12-27T22:16:19.488760+00:00",
+  "epoch": 2,
+  "last_run": "2026-12-28T07:28:46.510218+00:00",
   "scan_status": "success",
   "repositories_observed": 104,
-  "quantum_cid": "8b0ef7c8f7c6cd79d84e5f085d41f2e4d208f7be3f184744fd5e76e89e8737a9"
+  "quantum_cid": "bf29cef2262cc99c027711c5fcde010db4bec39c4e54c4c4a1df2bb132ba2003"
 }
