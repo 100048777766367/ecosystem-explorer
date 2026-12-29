@@ -1,8 +1,8 @@
 {
   "contract": "ecosystem-explorer.v1",
   "identity": "100048777766367/ecosystem-explorer",
-  "epoch": 3,
-  "timestamp": "2026-12-28T19:28:00.143220+00:00",
+  "epoch": 4,
+  "timestamp": "2026-12-29T13:08:07.992150+00:00",
   "status": "observed",
   "repositories_observed": 104,
   "repositories": [
@@ -58,7 +58,7 @@
       "name": "clean",
       "url": "https://github.com/100048777766367/clean",
       "branch": "main",
-      "updated_at": "2026-10-24T06:29:30Z"
+      "updated_at": "2026-12-29T01:51:54Z"
     },
     {
       "name": "cochlea",
@@ -631,6 +631,6 @@
       "updated_at": "2026-03-14T17:04:49Z"
     }
   ],
-  "previous_quantum_cid": "bf29cef2262cc99c027711c5fcde010db4bec39c4e54c4c4a1df2bb132ba2003",
-  "quantum_cid": "34a3fd35f6e65c41ceea06142147b4e5de80d8f529ad739edde342ce5cd707fb"
+  "previous_quantum_cid": "34a3fd35f6e65c41ceea06142147b4e5de80d8f529ad739edde342ce5cd707fb",
+  "quantum_cid": "16c408a4af72e8cc3900ec90fa1b9ad57b35194cab14dbb0e05f6fcfdd62a92c"
 }
