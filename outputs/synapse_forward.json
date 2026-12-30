@@ -1,8 +1,8 @@
 {
   "contract": "ecosystem-explorer.v1",
   "identity": "100048777766367/ecosystem-explorer",
-  "epoch": 6,
-  "timestamp": "2026-12-30T07:22:09.782350+00:00",
+  "epoch": 7,
+  "timestamp": "2026-12-30T16:36:43.524176+00:00",
   "status": "observed",
   "repositories_observed": 104,
   "repositories": [
@@ -631,6 +631,6 @@
       "updated_at": "2026-03-14T17:04:49Z"
     }
   ],
-  "previous_quantum_cid": "d00c6b31f862c6387d1105f0981461086004cd0ff23204006d0122aaeea1abde",
-  "quantum_cid": "fc603d107343ceea312694f1977dfac231b6a8a0a10c87a8e6b555287cb21d56"
+  "previous_quantum_cid": "fc603d107343ceea312694f1977dfac231b6a8a0a10c87a8e6b555287cb21d56",
+  "quantum_cid": "fa12ba539cca60721f08ca3baf5cf7879f9d0ad204d00c4e2559fad67a8b6fde"
 }
